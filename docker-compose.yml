@@ -1,0 +1,13 @@
+services:
+  mc-bedrock:
+    image: itzg/minecraft-bedrock-server
+    environment:
+      - EULA=TRUE
+      - SERVER_NAME=My Dokploy Server
+      - GAMEMODE=survival
+      - DIFFICULTY=easy
+    ports:
+      - "19132:19132/udp"
+    volumes:
+      - ./data:/data
+    restart: unless-stopped
