@@ -17,7 +17,7 @@ This repository contains a simple setup to run a Minecraft Bedrock server using 
     - Name it (e.g., `minecraft-bedrock`).
 4.  **Configure Source**:
     - Select **Git** as the source.
-    - Connect your GitHub account and select this repository.
+    - Connect your GitHub account and select the repository `Nonsenseworld/MinecraftBedrockServer`.
     - Branch: `main` (or master).
 5.  **Build Settings**:
     - **Build Type**: Select `Docker Compose`.

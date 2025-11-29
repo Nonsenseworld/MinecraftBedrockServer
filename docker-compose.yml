@@ -3,7 +3,7 @@ services:
     image: itzg/minecraft-bedrock-server
     environment:
       - EULA=TRUE
-      - SERVER_NAME=My Dokploy Server
+      - SERVER_NAME=Sand
       - GAMEMODE=survival
       - DIFFICULTY=easy
     ports:
